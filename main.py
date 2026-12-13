@@ -1,4 +1,4 @@
-
+# Fitur pemeriksaan dan validasi alamat IPv4 dan IPv6
 import ipaddress
 
 print("=== APLIKASI PEMERIKSA ALAMAT IP ===")
